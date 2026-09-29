@@ -2046,7 +2046,292 @@ var njMathsExamples = {
                         </div>
                     </div>
                     `
-                }
+                },
+                
+    {
+        question: "ઉદાહરણ 4: આકૃતિમાં, જો PQ || RS હોય, તો સાબિત કરો કે ∆POQ ~ ∆SOR.",
+        answer: `
+        <div style='background-color:#ffffff; padding:10px;'>
+            <p style='color:#0f172a;'><b>પ્રશ્ન:</b> આપેલ આકૃતિમાં રેખા PQ અને RS સમાંતર છે. સાબિત કરો કે ત્રિકોણ POQ અને ત્રિકોણ SOR સમરૂપ (~) છે.</p>
+            
+            <div style='text-align:center; margin: 15px 0;'>
+                <svg width='300' height='200' xmlns='http://www.w3.org/2000/svg'>
+                    <line x1='50' y1='50' x2='250' y2='50' stroke='black' stroke-width='2'/>
+                    <line x1='50' y1='150' x2='250' y2='150' stroke='black' stroke-width='2'/>
+                    <line x1='50' y1='50' x2='250' y2='150' stroke='blue' stroke-width='1.5'/>
+                    <line x1='250' y1='50' x2='50' y2='150' stroke='blue' stroke-width='1.5'/>
+                    <text x='35' y='55' font-weight='bold' font-size='14'>P</text>
+                    <text x='260' y='55' font-weight='bold' font-size='14'>Q</text>
+                    <text x='35' y='155' font-weight='bold' font-size='14'>S</text>
+                    <text x='260' y='155' font-weight='bold' font-size='14'>R</text>
+                    <text x='150' y='90' font-weight='bold' font-size='14'>O</text>
+                </svg>
+            </div>
+
+            <div style='background-color:#f8fafc; border-left:4px solid #64748b; padding:10px; margin-bottom:15px;'>
+                <b style='color:#0f172a;'>સ્ટેપ 1: આપેલી માહિતી લખવી</b><br>
+                આપણને આપેલું છે કે <b style='color:#be123c;'>PQ || RS</b> (PQ સમાંતર RS).<br>
+                અને રેખાઓ PR અને QS એકબીજાને બિંદુ 'O' માં છેદે છે.
+            </div>
+
+            <div style='background-color:#eff6ff; border-left:4px solid #3b82f6; padding:10px; margin-bottom:15px;'>
+                <b style='color:#1e3a8a;'>સ્ટેપ 2: ખૂણાઓ સરખાવવા (સાબિતી)</b><br>
+                ∆POQ અને ∆SOR માં:<br>
+                1. <b style='color:#047857;'>∠P = ∠R</b> (યુગ્મકોણ, કારણ કે PQ || RS અને PR છેદિકા છે)<br>
+                2. <b style='color:#047857;'>∠Q = ∠S</b> (યુગ્મકોણ, કારણ કે PQ || RS અને QS છેદિકા છે)<br>
+                3. <b style='color:#047857;'>∠POQ = ∠SOR</b> (અભિકોણો, કારણ કે બે રેખાઓ છેદે છે)
+            </div>
+
+            <div style='background-color:#f0fdf4; border-left:4px solid #10b981; padding:10px; margin-bottom:15px;'>
+                <b style='color:#065f46;'>સ્ટેપ 3: સમરૂપતાની શરત</b><br>
+                અહીં બંને ત્રિકોણના ત્રણેય અનુરૂપ ખૂણાઓ સમાન છે.<br>
+                તેથી, <b style='color:#b91c1c;'>ખુ.ખુ.ખુ. (AAA) સમરૂપતાની શરત</b> મુજબ:<br>
+                <b style='font-size:18px; color:#1d4ed8;'>∆POQ ~ ∆SOR</b> સાબિત થાય છે.
+            </div>
+
+            <div style='background-color:#fffbeb; border:2px dashed #f59e0b; border-radius:8px; padding:10px;'>
+                <b style='color:#d97706; font-size:16px;'>💡 નિતેશ સર ની શોર્ટકટ ટ્રીક:</b><br>
+                <span style='color:#374151;'>આકૃતિમાં "Z" ગોતો! જ્યારે બે લીટી સમાંતર હોય, ત્યારે <b>Z</b> બને એટલે તેના ખૂણા (યુગ્મકોણ) હંમેશા સરખા જ હોય. અને વચ્ચે ચોકડી <b>(X)</b> પડે એટલે સામસામેના ખૂણા (અભિકોણ) સરખા. ત્રણેય ખૂણા સરખા મળી ગયા એટલે 'ખુખુખુ' શરતથી સીધું જ કામ પૂરું!</span>
+            </div>
+        </div>
+        `
+    },
+    {
+        question: "ઉદાહરણ 5: આકૃતિનું અવલોકન કરો અને ∠P શોધો.",
+        answer: `
+        <div style='background-color:#ffffff; padding:10px;'>
+            <p style='color:#0f172a;'><b>પ્રશ્ન:</b> નીચે આપેલા બે ત્રિકોણોની બાજુઓ અને ખૂણાઓનું અવલોકન કરો અને ખૂણા P નું માપ શોધો.</p>
+            
+            <div style='text-align:center; margin: 15px 0;'>
+                <svg width='350' height='180' xmlns='http://www.w3.org/2000/svg'>
+                    <!-- Triangle 1 -->
+                    <polygon points='70,30 20,130 120,130' fill='none' stroke='black' stroke-width='2'/>
+                    <text x='65' y='20' font-weight='bold'>A</text>
+                    <text x='5' y='140' font-weight='bold'>B</text>
+                    <text x='125' y='140' font-weight='bold'>C</text>
+                    <text x='25' y='75' font-size='12'>3.8</text>
+                    <text x='60' y='145' font-size='12'>6</text>
+                    <text x='100' y='75' font-size='12'>3√3</text>
+                    <text x='60' y='55' font-size='12' fill='red'>80°</text>
+                    <text x='35' y='120' font-size='12' fill='red'>60°</text>
+                    
+                    <!-- Triangle 2 -->
+                    <polygon points='260,30 180,130 340,130' fill='none' stroke='black' stroke-width='2'/>
+                    <text x='255' y='20' font-weight='bold'>P</text>
+                    <text x='165' y='140' font-weight='bold'>Q</text>
+                    <text x='345' y='140' font-weight='bold'>R</text>
+                    <text x='200' y='75' font-size='12'>12</text>
+                    <text x='250' y='145' font-size='12'>7.6</text>
+                    <text x='310' y='75' font-size='12'>6√3</text>
+                </svg>
+            </div>
+
+            <div style='background-color:#f8fafc; border-left:4px solid #64748b; padding:10px; margin-bottom:15px;'>
+                <b style='color:#0f172a;'>સ્ટેપ 1: બાજુઓનો ગુણોત્તર (Ratio) ચેક કરો</b><br>
+                આપણે અનુરૂપ બાજુઓનો ગુણોત્તર લઈએ:<br>
+                <ul style='margin-top:5px;'>
+                    <li>AB / RQ = 3.8 / 7.6 = <b>1/2</b></li>
+                    <li>BC / QP = 6 / 12 = <b>1/2</b></li>
+                    <li>CA / PR = 3√3 / 6√3 = <b>1/2</b></li>
+                </ul>
+            </div>
+
+            <div style='background-color:#eff6ff; border-left:4px solid #3b82f6; padding:10px; margin-bottom:15px;'>
+                <b style='color:#1e3a8a;'>સ્ટેપ 2: સમરૂપતા સાબિત કરવી</b><br>
+                અહીં બધી જ અનુરૂપ બાજુઓ સમપ્રમાણમાં છે. (AB/RQ = BC/QP = CA/PR).<br>
+                માટે, <b style='color:#047857;'>બા.બા.બા. (SSS) સમરૂપતાની શરત</b> મુજબ:<br>
+                <b>∆ABC ~ ∆RQP</b> (ખાસ ધ્યાન રાખો: અનુરૂપ શિરોબિંદુઓ પ્રમાણે નામ લખવા પડે)
+            </div>
+
+            <div style='background-color:#f0fdf4; border-left:4px solid #10b981; padding:10px; margin-bottom:15px;'>
+                <b style='color:#065f46;'>સ્ટેપ 3: ખૂણો P શોધવો</b><br>
+                જો ત્રિકોણો સમરૂપ હોય, તો તેના અનુરૂપ ખૂણા સમાન હોય.<br>
+                તેથી, ∠C = ∠P થશે.<br>
+                ∆ABC માં, ત્રણેય ખૂણાનો સરવાળો 180° થાય.<br>
+                ∠C = 180° - (∠A + ∠B) = 180° - (80° + 60°) = 180° - 140° = <b style='color:#b91c1c;'>40°</b><br>
+                <b style='font-size:18px; color:#1d4ed8;'>∴ ∠P = 40°</b>
+            </div>
+
+            <div style='background-color:#fffbeb; border:2px dashed #f59e0b; border-radius:8px; padding:10px;'>
+                <b style='color:#d97706; font-size:16px;'>💡 નિતેશ સર ની શોર્ટકટ ટ્રીક:</b><br>
+                <span style='color:#374151;'>પહેલા ત્રિકોણના માપ જુઓ અને બીજાના જુઓ! 3.8 ના ડબલ 7.6, 6 ના ડબલ 12 અને 3√3 ના ડબલ 6√3. મતલબ બાજુઓ સીધી ડબલ જ થાય છે, એટલે ત્રિકોણો સમરૂપ (Photocopy) જ છે! પેલા ત્રિકોણમાં બે ખૂણા આપ્યા છે, ત્રીજો ગોતી લો (180 - 140 = 40). P ખૂણો C ની સામે બેસે છે, તો જવાબ સીધો <b>40°</b> આવી જાય! કાગળ પર લખ્યા વગર જ મગજમાં ગણતરી!</span>
+            </div>
+        </div>
+        `
+    },
+    {
+        question: "ઉદાહરણ 6: આકૃતિમાં, OA · OB = OC · OD છે. સાબિત કરો કે ∠A = ∠C અને ∠B = ∠D.",
+        answer: `
+        <div style='background-color:#ffffff; padding:10px;'>
+            <p style='color:#0f172a;'><b>પ્રશ્ન:</b> આપેલ આકૃતિ માટે OA × OB = OC × OD આપેલ છે, સાબિત કરો કે અનુરૂપ ખૂણાઓ સમાન છે.</p>
+            
+            <div style='text-align:center; margin: 15px 0;'>
+                <svg width='300' height='200' xmlns='http://www.w3.org/2000/svg'>
+                    <line x1='50' y1='50' x2='250' y2='150' stroke='black' stroke-width='2'/>
+                    <line x1='250' y1='50' x2='50' y2='150' stroke='black' stroke-width='2'/>
+                    <line x1='50' y1='50' x2='50' y2='150' stroke='blue' stroke-width='1.5' stroke-dasharray='4'/>
+                    <line x1='250' y1='50' x2='250' y2='150' stroke='blue' stroke-width='1.5' stroke-dasharray='4'/>
+                    <text x='35' y='45' font-weight='bold'>A</text>
+                    <text x='255' y='45' font-weight='bold'>C</text>
+                    <text x='35' y='165' font-weight='bold'>D</text>
+                    <text x='255' y='165' font-weight='bold'>B</text>
+                    <text x='145' y='90' font-weight='bold'>O</text>
+                </svg>
+            </div>
+
+            <div style='background-color:#f8fafc; border-left:4px solid #64748b; padding:10px; margin-bottom:15px;'>
+                <b style='color:#0f172a;'>સ્ટેપ 1: આપેલ સમીકરણને ગુણોત્તરમાં ફેરવવું</b><br>
+                આપેલ છે: OA · OB = OC · OD<br>
+                આને આપણે આ રીતે લખી શકીએ: <b style='color:#b91c1c;'>OA / OC = OD / OB</b> ... (સમીકરણ 1)
+            </div>
+
+            <div style='background-color:#eff6ff; border-left:4px solid #3b82f6; padding:10px; margin-bottom:15px;'>
+                <b style='color:#1e3a8a;'>સ્ટેપ 2: ત્રિકોણોને સરખાવવા</b><br>
+                ∆AOD અને ∆COB માં ચેક કરીએ:<br>
+                1. બાજુઓનો ગુણોત્તર સરખો છે (OA/OC = OD/OB) સમીકરણ 1 પરથી.<br>
+                2. <b style='color:#047857;'>∠AOD = ∠COB</b> (આ બંને અભિકોણો છે, એટલે સમાન જ હોય)
+            </div>
+
+            <div style='background-color:#f0fdf4; border-left:4px solid #10b981; padding:10px; margin-bottom:15px;'>
+                <b style='color:#065f46;'>સ્ટેપ 3: સમરૂપતા અને સાબિતી</b><br>
+                અહીં બે બાજુઓનો ગુણોત્તર સમાન છે અને તેમની વચ્ચેનો અંતર્ગત ખૂણો સમાન છે.<br>
+                માટે, <b style='color:#b91c1c;'>બા.ખૂ.બા. (SAS) સમરૂપતાની શરત</b> મુજબ:<br>
+                <b>∆AOD ~ ∆COB</b><br><br>
+                આપણે જાણીએ છીએ કે સમરૂપ ત્રિકોણોના અનુરૂપ ખૂણાઓ સમાન હોય છે.<br>
+                <b style='font-size:18px; color:#1d4ed8;'>∴ ∠A = ∠C અને ∠D = ∠B</b> (સાબિત થાય છે).
+            </div>
+
+            <div style='background-color:#fffbeb; border:2px dashed #f59e0b; border-radius:8px; padding:10px;'>
+                <b style='color:#d97706; font-size:16px;'>💡 નિતેશ સર ની શોર્ટકટ ટ્રીક:</b><br>
+                <span style='color:#374151;'>ગણિતમાં જ્યારે પણ 'ગુણાકાર' (OA × OB = OC × OD) આપેલો હોય, તેને પકડીને 'ભાગાકાર' (OA/OC = OD/OB) માં ફેરવી નાખો! એટલે તમને બાજુઓ (બા..બા) મળી જશે. અને આકૃતિમાં ચોકડી <b>(X)</b> દેખાય એટલે સામસામેનો ખૂણો (ખૂ) મફતમાં મળે! એટલે <b>બા.ખૂ.બા.</b> શરત બની ગઈ અને કામ પૂરું!</span>
+            </div>
+        </div>
+        `
+    },
+    {
+        question: "ઉદાહરણ 7: 90 સેમી ઊંચાઈવાળી એક છોકરી 1.2 મીટર/સેકન્ડ ની ઝડપે વીજળીના થાંભલાના તળિયેથી દૂર જઈ રહી છે. જો ગોળો જમીનથી 3.6 મીટર ઊંચે હોય, તો 4 સેકન્ડ પછી તેના પડછાયાની લંબાઈ શોધો.",
+        answer: `
+        <div style='background-color:#ffffff; padding:10px;'>
+            <p style='color:#0f172a;'><b>પ્રશ્ન:</b> થાંભલાથી દૂર જતી છોકરીના પડછાયાની લંબાઈ શોધવાની છે.</p>
+            
+            <div style='text-align:center; margin: 15px 0;'>
+                <svg width='350' height='220' xmlns='http://www.w3.org/2000/svg'>
+                    <line x1='50' y1='20' x2='50' y2='180' stroke='#334155' stroke-width='6'/> <!-- Lamp -->
+                    <circle cx='50' cy='20' r='10' fill='#facc15'/> <!-- Light bulb -->
+                    <line x1='150' y1='130' x2='150' y2='180' stroke='#c026d3' stroke-width='4'/> <!-- Girl -->
+                    <line x1='30' y1='180' x2='300' y2='180' stroke='black' stroke-width='2'/> <!-- Ground -->
+                    <line x1='50' y1='20' x2='250' y2='180' stroke='#eab308' stroke-width='1.5' stroke-dasharray='5'/> <!-- Light ray -->
+                    <text x='20' y='100' font-size='12' font-weight='bold'>3.6 m (AB)</text>
+                    <text x='160' y='160' font-size='12' font-weight='bold'>0.9 m (CD)</text>
+                    <text x='90' y='200' font-size='12' font-weight='bold'>4.8 m (BD)</text>
+                    <text x='190' y='200' font-size='12' font-weight='bold'>x m (DE)</text>
+                    <text x='35' y='15' font-weight='bold'>A</text>
+                    <text x='35' y='195' font-weight='bold'>B</text>
+                    <text x='140' y='125' font-weight='bold'>C</text>
+                    <text x='140' y='195' font-weight='bold'>D</text>
+                    <text x='255' y='195' font-weight='bold'>E</text>
+                </svg>
+            </div>
+
+            <div style='background-color:#f8fafc; border-left:4px solid #64748b; padding:10px; margin-bottom:15px;'>
+                <b style='color:#0f172a;'>સ્ટેપ 1: માપને સરખા એકમમાં ફેરવવા અને અંતર શોધવું</b><br>
+                છોકરીની ઊંચાઈ (CD) = 90 સેમી = <b>0.9 મીટર</b><br>
+                થાંભલાની ઊંચાઈ (AB) = <b>3.6 મીટર</b><br>
+                ઝડપ = 1.2 મીટર/સેકન્ડ, સમય = 4 સેકન્ડ.<br>
+                છોકરીએ કાપેલું અંતર (BD) = ઝડપ × સમય = 1.2 × 4 = <b style='color:#be123c;'>4.8 મીટર</b>.<br>
+                ધારો કે 4 સેકન્ડ પછી તેના પડછાયાની લંબાઈ (DE) = <b style='color:#be123c;'>x મીટર</b> છે.
+            </div>
+
+            <div style='background-color:#eff6ff; border-left:4px solid #3b82f6; padding:10px; margin-bottom:15px;'>
+                <b style='color:#1e3a8a;'>સ્ટેપ 2: બે ત્રિકોણોને સમરૂપ સાબિત કરવા</b><br>
+                મોટો ત્રિકોણ ∆ABE અને નાનો ત્રિકોણ ∆CDE ધ્યાનમાં લો:<br>
+                1. ∠B = ∠D = 90° (થાંભલો અને છોકરી બંને જમીન સાથે કાટખૂણે ઊભા હોય).<br>
+                2. ∠E = ∠E (બંનેમાં સામાન્ય ખૂણો).<br>
+                તેથી, <b style='color:#047857;'>ખુ.ખુ. શરત</b> મુજબ <b>∆ABE ~ ∆CDE</b>.
+            </div>
+
+            <div style='background-color:#f0fdf4; border-left:4px solid #10b981; padding:10px; margin-bottom:15px;'>
+                <b style='color:#065f46;'>સ્ટેપ 3: ગુણોત્તર લઈ કિંમત શોધવી</b><br>
+                ત્રિકોણ સમરૂપ હોવાથી તેમની બાજુઓનો ગુણોત્તર સમાન થાય:<br>
+                BE / DE = AB / CD<br>
+                (BD + DE) / DE = AB / CD<br>
+                (4.8 + x) / x = 3.6 / 0.9<br>
+                (4.8 + x) / x = 4<br>
+                4.8 + x = 4x<br>
+                4.8 = 3x  => x = 4.8 / 3 = 1.6<br>
+                <b style='font-size:18px; color:#1d4ed8;'>∴ પડછાયાની લંબાઈ = 1.6 મીટર</b>
+            </div>
+
+            <div style='background-color:#fffbeb; border:2px dashed #f59e0b; border-radius:8px; padding:10px;'>
+                <b style='color:#d97706; font-size:16px;'>💡 નિતેશ સર ની શોર્ટકટ ટ્રીક:</b><br>
+                <span style='color:#374151;'>આવા દાખલામાં હંમેશા <b>"મોટો ત્રિકોણ અને નાનો ત્રિકોણ"</b> સમરૂપ જ હોય! સીધું શોર્ટમાં વિચારો: મોટી ઊંચાઈ / નાની ઊંચાઈ = મોટો પાયો / નાનો પાયો. (3.6 / 0.9 = 4 થાય). એનો મતલબ મોટો પાયો (BE), નાના પાયા (x) કરતાં 4 ગણો છે! BE = 4x. હવે BE માંથી BD બાદ કરો તો 3x વધે, અને BD 4.8 છે. તો 3x = 4.8 => સીધો જવાબ x = 1.6 મીટર!</span>
+            </div>
+        </div>
+        `
+    },
+    {
+        question: "ઉદાહરણ 8: આકૃતિમાં, CM અને RN અનુક્રમે ∆ABC અને ∆PQR ની મધ્યગાઓ છે. જો ∆ABC ~ ∆PQR હોય, તો સાબિત કરો કે: (i) ∆AMC ~ ∆PNR (ii) CM/RN = AB/PQ (iii) ∆CMB ~ ∆RNQ",
+        answer: `
+        <div style='background-color:#ffffff; padding:10px;'>
+            <p style='color:#0f172a;'><b>પ્રશ્ન:</b> બે સમરૂપ ત્રિકોણોની મધ્યગાઓને લગતી સાબિતી કરવાની છે.</p>
+            
+            <div style='text-align:center; margin: 15px 0;'>
+                <svg width='350' height='160' xmlns='http://www.w3.org/2000/svg'>
+                    <!-- Triangle ABC -->
+                    <polygon points='80,20 20,120 140,120' fill='none' stroke='black' stroke-width='2'/>
+                    <line x1='80' y1='20' x2='80' y2='120' stroke='red' stroke-width='1.5' stroke-dasharray='4'/>
+                    <text x='75' y='15' font-weight='bold'>C</text>
+                    <text x='5' y='130' font-weight='bold'>A</text>
+                    <text x='145' y='130' font-weight='bold'>B</text>
+                    <text x='75' y='135' font-weight='bold'>M</text>
+                    
+                    <!-- Triangle PQR -->
+                    <polygon points='260,40 220,120 300,120' fill='none' stroke='black' stroke-width='2'/>
+                    <line x1='260' y1='40' x2='260' y2='120' stroke='red' stroke-width='1.5' stroke-dasharray='4'/>
+                    <text x='255' y='35' font-weight='bold'>R</text>
+                    <text x='205' y='130' font-weight='bold'>P</text>
+                    <text x='305' y='130' font-weight='bold'>Q</text>
+                    <text x='255' y='135' font-weight='bold'>N</text>
+                </svg>
+            </div>
+
+            <div style='background-color:#f8fafc; border-left:4px solid #64748b; padding:10px; margin-bottom:15px;'>
+                <b style='color:#0f172a;'>સ્ટેપ 1: આપેલ માહિતી પરથી (મુખ્ય ત્રિકોણો સમરૂપ છે)</b><br>
+                ∆ABC ~ ∆PQR આપેલું છે. તેથી,<br>
+                1. AB / PQ = BC / QR = CA / RP<br>
+                2. ∠A = ∠P, ∠B = ∠Q, ∠C = ∠R<br>
+                વળી, CM અને RN મધ્યગાઓ છે, એટલે કે તે પાયાના બે સરખા ભાગ કરે છે.<br>
+                AM = 1/2 AB અને PN = 1/2 PQ
+            </div>
+
+            <div style='background-color:#eff6ff; border-left:4px solid #3b82f6; padding:10px; margin-bottom:15px;'>
+                <b style='color:#1e3a8a;'>સ્ટેપ 2: (i) ∆AMC ~ ∆PNR સાબિત કરવું</b><br>
+                આપણને ખબર છે કે AB / PQ = CA / RP છે.<br>
+                (2 × AM) / (2 × PN) = CA / RP<br>
+                ∴ <b style='color:#be123c;'>AM / PN = CA / RP</b><br>
+                અને <b style='color:#be123c;'>∠A = ∠P</b> (ઉપર મુજબ).<br>
+                તેથી, <b>બા.ખૂ.બા. (SAS) શરત</b> મુજબ <b>∆AMC ~ ∆PNR</b> સાબિત થાય છે.
+            </div>
+
+            <div style='background-color:#f0fdf4; border-left:4px solid #10b981; padding:10px; margin-bottom:15px;'>
+                <b style='color:#065f46;'>સ્ટેપ 3: (ii) અને (iii) સાબિત કરવા</b><br>
+                <b>(ii) માટે:</b> આપણે ∆AMC ~ ∆PNR સાબિત કર્યું. સમરૂપ ત્રિકોણની બાજુઓ સમપ્રમાણમાં હોય.<br>
+                ∴ CM / RN = CA / RP<br>
+                પરંતુ CA / RP = AB / PQ છે.<br>
+                ∴ <b style='color:#1d4ed8;'>CM / RN = AB / PQ</b> સાબિત થાય છે.<br><br>
+                
+                <b>(iii) માટે:</b> આ જ રીતે ∆CMB અને ∆RNQ માં:<br>
+                BC / QR = CM / RN = MB / NQ સાબિત કરી શકાય.<br>
+                તેથી <b>બા.બા.બા. (SSS) શરત</b> મુજબ <b style='color:#1d4ed8;'>∆CMB ~ ∆RNQ</b> સાબિત થાય છે.
+            </div>
+
+            <div style='background-color:#fffbeb; border:2px dashed #f59e0b; border-radius:8px; padding:10px;'>
+                <b style='color:#d97706; font-size:16px;'>💡 નિતેશ સર ની શોર્ટકટ ટ્રીક:</b><br>
+                <span style='color:#374151;'>જો આખો મોટો બંગલો (ત્રિકોણ) સરખો હોય (સમરૂપ હોય), તો મધ્યગા તેને બરાબર બે અડધા ટુકડામાં વહેંચે. એટલે તેના અડધા ટુકડા (નાના ત્રિકોણો) પણ ઓટોમેટિક સમરૂપ (Photocopy) જ થાય! ખાલી <b>બા.ખૂ.બા.</b> શરત ગોઠવીને લખી નાખવાનું. એક બાજુ (અડધી થયેલી), વચ્ચેનો ખૂણો અને બીજી બાજુ.. સાબિતી ડન!</span>
+            </div>
+        </div>
+        `
+    }
             ]
         },
         // ------------------------------------
