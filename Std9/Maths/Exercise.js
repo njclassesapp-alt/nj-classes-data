@@ -3256,60 +3256,13 @@ var njMathsExercise = {
                     </div>
                 </div>`
             },
-            { 
-                "questionNumber": "સ્વાધ્યાય 5.1 - પ્રશ્ન 6",
-                "marks": 3,
-                "question": "આકૃતિમાં જો AC = BD હોય, તો સાબિત કરો કે AB = CD.", 
-                "answer": `
-                <div style='background-color:#ffffff; padding:15px; border:1px solid #cbd5e1; border-radius:8px;'>
-                    
-                    <div style='text-align:center; overflow-x:auto; background-color:#f0fdf4; padding:15px; border-radius:8px; border:1px dashed #16a34a; margin-bottom:15px;'>
-                        <svg width="400" height="80" xmlns="http://www.w3.org/2000/svg">
-                            <line x1="30" y1="40" x2="370" y2="40" stroke="#16a34a" stroke-width="3"/>
-                            
-                            <circle cx="30" cy="40" r="5" fill="#be123c"/>
-                            <text x="25" y="30" fill="#be123c" font-weight="bold">A</text>
-                            
-                            <circle cx="140" cy="40" r="5" fill="#1e3a8a"/>
-                            <text x="135" y="30" fill="#1e3a8a" font-weight="bold">B</text>
-                            
-                            <circle cx="260" cy="40" r="5" fill="#1e3a8a"/>
-                            <text x="255" y="30" fill="#1e3a8a" font-weight="bold">C</text>
-                            
-                            <circle cx="370" cy="40" r="5" fill="#be123c"/>
-                            <text x="365" y="30" fill="#be123c" font-weight="bold">D</text>
-                            
-                            <path d="M 30 55 L 30 65 L 260 65 L 260 55" fill="none" stroke="#ea580c" stroke-width="2"/>
-                            <text x="135" y="80" fill="#ea580c" font-size="14" font-weight="bold">AC</text>
-                            
-                            <path d="M 140 10 L 140 20 L 370 20 L 370 10" fill="none" stroke="#ea580c" stroke-width="2" transform="translate(0, -15)"/>
-                            <text x="245" y="0" fill="#ea580c" font-size="14" font-weight="bold">BD</text>
-                        </svg>
-                    </div>
-
-                    <div style='background-color:#fff1f2; padding:15px; border-left:4px solid #be123c; border-radius:5px;'>
-                        <p style='margin:0 0 10px 0; font-size:15px; color:#881337;'><b>સાબિતી:</b></p>
-                        <div style='font-family:monospace; font-size:15px; color:#4c0519; line-height:1.8; margin-left:20px;'>
-                            આપેલું છે કે: <br>
-                            <b>AC = BD</b> ......(સમીકરણ 1)<br><br>
-                            હવે આકૃતિ પરથી આપણે જોઈ શકીએ છીએ કે:<br>
-                            AC એ બે ભાગનો બનેલો છે: <b>AC = AB + BC</b> ......(સમીકરણ 2)<br>
-                            BD પણ બે ભાગનો બનેલો છે: <b>BD = BC + CD</b> ......(સમીકરણ 3)<br><br>
-                            સમીકરણ (2) અને (3) ની કિંમતો સમીકરણ (1) માં મૂકતાં:<br>
-                            &there4; <b>AB + BC = BC + CD</b><br><br>
-                            યુક્લિડના સ્વયંસિદ્ધ સત્ય (3) મુજબ: "સરખામાંથી સરખું બાદ કરીએ તો શેષફળ સરખું રહે".<br>
-                            અહીં બંને બાજુથી સામાન્ય ભાગ <b>BC</b> બાદ કરતાં:<br>
-                            &there4; AB + BC - BC = BC + CD - BC<br>
-                            &there4; <b style='color:#be123c; font-size:18px;'>AB = CD</b> &nbsp;&nbsp;&nbsp; <span style='color:#16a34a;'>(સાબિત થાય છે)</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div style='background-color:#fffbeb; padding:15px; border-radius:8px; border:2px dashed #ca8a04; margin-top:15px;'>
-                    <b style='color:#b45309; font-size:16px;'>🎯 Nitesh Sir ની સ્માર્ટ ટ્રીક:</b> 
-                    <p style='margin:5px 0 0 0; font-size:15px; color:#854d0e;'>જ્યારે બે મોટા ટુકડા સમાન હોય, અને બંનેમાં કોઈ એક ભાગ <b>Common (સામાન્ય)</b> આવતો હોય, તો તે Common ભાગને હટાવી દેવાથી વધેલા બાકીના ટુકડા હંમેશા સમાન જ થાય. અહીં <b>BC</b> એ common ભાગ છે, જેને કાઢી નાખવાથી AB અને CD સમાન થઈ ગયા!</p>
-                </div>`
-            },
+     { 
+    "questionNumber": "સ્વાધ્યાય 5.1 - પ્રશ્ન 6",
+    "marks": 3,
+    "question": "આકૃતિમાં જો AC = BD હોય, તો સાબિત કરો કે AB = CD.<br><br><div style='text-align:center; margin-top: 15px;'><svg width=\"400\" height=\"80\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 80\"><line x1=\"20\" y1=\"40\" x2=\"380\" y2=\"40\" stroke=\"#111827\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"40\" r=\"4\" fill=\"#be123c\"/><text x=\"55\" y=\"25\" fill=\"#be123c\" font-weight=\"bold\" font-family=\"sans-serif\" font-size=\"16px\">A</text><circle cx=\"150\" cy=\"40\" r=\"4\" fill=\"#1e3a8a\"/><text x=\"145\" y=\"25\" fill=\"#1e3a8a\" font-weight=\"bold\" font-family=\"sans-serif\" font-size=\"16px\">B</text><circle cx=\"250\" cy=\"40\" r=\"4\" fill=\"#1e3a8a\"/><text x=\"245\" y=\"25\" fill=\"#1e3a8a\" font-weight=\"bold\" font-family=\"sans-serif\" font-size=\"16px\">C</text><circle cx=\"340\" cy=\"40\" r=\"4\" fill=\"#be123c\"/><text x=\"335\" y=\"25\" fill=\"#be123c\" font-weight=\"bold\" font-family=\"sans-serif\" font-size=\"16px\">D</text><path d=\"M 60 55 L 60 65 L 250 65 L 250 55\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2\"/><text x=\"145\" y=\"78\" fill=\"#ea580c\" font-size=\"13px\" font-weight=\"bold\" font-family=\"sans-serif\">AC</text><path d=\"M 150 15 L 150 5 L 340 5 L 340 15\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\"/><text x=\"235\" y=\"20\" fill=\"#16a34a\" font-size=\"13px\" font-weight=\"bold\" font-family=\"sans-serif\" transform=\"translate(0, -22)\">BD</text></svg></div>", 
+    "answer": "<div style='background-color:#ffffff; padding:15px; border:1px solid #cbd5e1; border-radius:8px;'><div style='background-color:#f0f9ff; padding:15px; border-left:4px solid #0284c7; border-radius:5px; margin-bottom:15px;'><p style='margin:0 0 5px 0; font-size:15px; color:#0369a1;'><b>પક્ષ:</b></p><p style='margin:0 0 10px 20px; font-size:15px;'>આકૃતિમાં એક રેખા પર ચાર બિંદુઓ A, B, C અને D આપેલા છે. તથા <b>AC = BD</b> આપેલ છે.</p><p style='margin:0 0 5px 0; font-size:15px; color:#0369a1;'><b>સાધ્ય:</b></p><p style='margin:0 0 0 20px; font-size:15px;'><b>AB = CD</b> સાબિત કરવાનું છે.</p></div><div style='background-color:#fff1f2; padding:15px; border-left:4px solid #be123c; border-radius:5px;'><p style='margin:0 0 10px 0; font-size:15px; color:#881337;'><b>સાબિતી:</b></p><div style='font-family:sans-serif; font-size:15px; color:#4c0519; line-height:1.8; margin-left:20px;'>આપેલું છે કે:<br><b>AC = BD</b> ......(સમીકરણ 1)<br><br>હવે આકૃતિ પરથી આપણે જોઈ શકીએ છીએ કે બિંદુ B એ A અને C ની વચ્ચે છે, તથા બિંદુ C એ B અને D ની વચ્ચે છે. તેથી:<br>AC એ બે ભાગનો બનેલો છે: <b>AC = AB + BC</b> ......(સમીકરણ 2)<br>BD પણ બે ભાગનો બનેલો છે: <b>BD = BC + CD</b> ......(સમીકરણ 3)<br><br>સમીકરણ (2) અને (3) ની કિંમતો સમીકરણ (1) માં મૂકતાં:<br>&there4; <b>AB + BC = BC + CD</b><br><br>યુક્લિડના સ્વયંસિદ્ધ સત્ય (3) મુજબ: <i>\"સરખામાંથી સરખું બાદ કરીએ તો શેષફળ સરખું રહે\"</i>.<br>અહીં બંને બાજુથી સામાન્ય ભાગ <b>BC</b> બાદ કરતાં:<br>&there4; AB + BC - BC = BC + CD - BC<br>&there4; <b style='color:#be123c; font-size:18px;'>AB = CD</b> &nbsp;&nbsp;&nbsp; <span style='color:#16a34a;'>(સાબિત થાય છે)</span></div></div></div><div style='background-color:#fffbeb; padding:15px; border-radius:8px; border:2px dashed #ca8a04; margin-top:15px;'><b style='color:#b45309; font-size:16px;'>🎯 Nitesh Sir ની સ્માર્ટ ટ્રીક:</b><p style='margin:5px 0 0 0; font-size:15px; color:#854d0e;'>જ્યારે બે મોટા ટુકડા સમાન હોય, અને બંનેમાં કોઈ એક ભાગ <b>Common (સામાન્ય)</b> આવતો હોય, તો તે Common ભાગને હટાવી દેવાથી વધેલા બાકીના ટુકડા હંમેશા સમાન જ થાય. અહીં <b>BC</b> એ common ભાગ છે, જેને કાઢી નાખવાથી AB અને CD સમાન થઈ ગયા!</p></div>"
+     },
+            
                { 
                 "questionNumber": "સ્વાધ્યાય 5.1 - પ્રશ્ન 7",
                 "marks": 2,
