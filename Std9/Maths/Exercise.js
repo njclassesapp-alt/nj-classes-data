@@ -5592,67 +5592,112 @@ var njMathsExercise = {
             { 
                 "questionNumber": "સ્વાધ્યાય 8.1 - પ્રશ્ન 7",
                 "marks": 5,
-                "question": "ΔABC અને ΔDEF માં, AB = DE, AB || DE, BC = EF અને BC || EF છે. શિરોબિંદુઓ A, B અને C ને અનુક્રમે D, E અને F સાથે જોડેલા છે. સાબિત કરો કે:<br>(i) ચતુષ્કોણ ABED સમાંતરબાજુ ચતુષ્કોણ છે.<br>(ii) ચતુષ્કોણ BEFC સમાંતરબાજુ ચતુષ્કોણ છે.<br>(iii) AD || CF અને AD = CF<br>(iv) ચતુષ્કોણ ACFD સમાંતરબાજુ ચતુષ્કોણ છે.<br>(v) AC = DF<br>(vi) ΔABC ≅ ΔDEF", 
+                "question": "સમલંબ ચતુષ્કોણ ABCD માં AB || CD અને AD = BC (જુઓ આકૃતિ 8.14). સાબિત કરો કે,<br>(i) &ang;A = &ang;B<br>(ii) &ang;C = &ang;D<br>(iii) &Delta;ABC &cong; &Delta;BAD<br>(iv) વિકર્ણ AC = વિકર્ણ BD<br><br><i>[સૂચના : AB ને લંબાવો અને C માંથી DA ને સમાંતર તથા AB ને E માં છેદતી એક રેખા દોરો.]</i>", 
                 "answer": `
                 <div style='background-color:#ffffff; padding:15px; border:1px solid #cbd5e1; border-radius:8px;'>
                     <div style='text-align:center; overflow-x:auto; background-color:#f8fafc; padding:15px; border-radius:8px; border:1px dashed #cbd5e1; margin-bottom:15px;'>
-                        <svg viewBox="0 0 350 250" style="width:100%; max-width:350px;" xmlns="http://www.w3.org/2000/svg">
-                            <polygon points="100,50 50,150 150,150" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4,4"/>
+                        <svg viewBox="0 0 360 235" style="width:100%; max-width:360px;" xmlns="http://www.w3.org/2000/svg">
+                            <!-- સમલંબ ચતુષ્કોણ ABCD નો રંગ -->
+                            <polygon points="95,60 195,60 245,190 45,190" fill="#f0f9ff" stroke="none"/>
+                            <!-- સમદ્વિબાજુ ત્રિકોણ BCE નો આછો નારંગી રંગ -->
+                            <polygon points="195,60 245,190 295,60" fill="#fff7ed" stroke="none"/>
                             
-                            <polygon points="200,100 150,200 250,200" fill="#f0f9ff" stroke="#0284c7" stroke-width="2"/>
+                            <!-- વિકર્ણો AC અને BD (ભાગ iii અને iv સમજવા માટે) -->
+                            <line x1="95" y1="60" x2="245" y2="190" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4,3"/>
+                            <line x1="195" y1="60" x2="45" y2="190" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4,3"/>
                             
-                            <line x1="200" y1="100" x2="100" y2="50" stroke="#be123c" stroke-width="2"/> <line x1="150" y1="200" x2="50" y2="150" stroke="#16a34a" stroke-width="2"/> <line x1="250" y1="200" x2="150" y2="150" stroke="#ea580c" stroke-width="2"/> <text x="210" y="100" fill="#0f172a" font-weight="bold">A</text>
-                            <text x="145" y="215" fill="#0f172a" font-weight="bold">B</text>
-                            <text x="255" y="215" fill="#0f172a" font-weight="bold">C</text>
+                            <!-- સમલંબ ચતુષ્કોણ ABCD ની મુખ્ય બાજુઓ -->
+                            <polygon points="95,60 195,60 245,190 45,190" fill="none" stroke="#0284c7" stroke-width="2.2"/>
                             
-                            <text x="90" y="45" fill="#0f172a" font-weight="bold">D</text>
-                            <text x="35" y="155" fill="#0f172a" font-weight="bold">E</text>
-                            <text x="155" y="145" fill="#0f172a" font-weight="bold">F</text>
+                            <!-- AB ને E સુધી લંબાવેલું કિરણ -->
+                            <line x1="195" y1="60" x2="328" y2="60" stroke="#0284c7" stroke-width="2.2"/>
+                            <polygon points="334,60 324,55 324,65" fill="#0284c7"/>
+                            
+                            <!-- C માંથી DA ને સમાંતર રેખા CE (રચના) -->
+                            <line x1="245" y1="190" x2="303" y2="39" stroke="#ea580c" stroke-width="2.2" stroke-dasharray="5,4"/>
+                            
+                            <!-- AD = BC સમાન બાજુની નિશાનીઓ -->
+                            <line x1="64.5" y1="123" x2="75.5" y2="127" stroke="#be123c" stroke-width="2"/>
+                            <line x1="214.5" y1="127" x2="225.5" y2="123" stroke="#be123c" stroke-width="2"/>
+                            
+                            <!-- ΔBCE માં સમાન ખૂણા ∠CBE અને ∠E ની નિશાનીઓ -->
+                            <path d="M 215,60 A 20,20 0 0,1 202.2,78.7" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+                            <path d="M 275,60 A 20,20 0 0,0 287.8,78.7" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+                            
+                            <!-- શિરોબિંદુઓનાં ટપકાં -->
+                            <circle cx="95" cy="60" r="3.5" fill="#0284c7"/>
+                            <circle cx="195" cy="60" r="3.5" fill="#0284c7"/>
+                            <circle cx="245" cy="190" r="3.5" fill="#0284c7"/>
+                            <circle cx="45" cy="190" r="3.5" fill="#0284c7"/>
+                            <circle cx="295" cy="60" r="3.5" fill="#ea580c"/>
+                            
+                            <!-- નામકરણ A, B, C, D, E -->
+                            <text x="80" y="50" fill="#0f172a" font-weight="bold" font-size="15">A</text>
+                            <text x="190" y="48" fill="#0f172a" font-weight="bold" font-size="15">B</text>
+                            <text x="252" y="202" fill="#0f172a" font-weight="bold" font-size="15">C</text>
+                            <text x="26" y="202" fill="#0f172a" font-weight="bold" font-size="15">D</text>
+                            <text x="303" y="80" fill="#ea580c" font-weight="bold" font-size="15">E</text>
+                            
+                            <!-- આકૃતિનું શીર્ષક -->
+                            <text x="180" y="222" text-anchor="middle" fill="#0284c7" font-weight="bold" font-size="13">આકૃતિ 8.14 (AD = BC, AB || CD, AD || CE)</text>
                         </svg>
                     </div>
 
                     <div style='background-color:#f0f9ff; padding:12px; border-left:4px solid #0284c7; border-radius:5px;'>
-                        <div style='font-size:14px; color:#0369a1; line-height:1.8; margin-left:10px;'>
-                            <b>(i) ચતુષ્કોણ ABED સમાંતરબાજુ ચતુષ્કોણ છે:</b><br>
-                            પક્ષમાં આપેલું છે કે, <b>AB = DE અને AB || DE</b>.<br>
-                            જો કોઈ ચતુષ્કોણમાં સામસામેની બાજુઓની <b>એક જ જોડ</b> સમાન અને સમાંતર બંને હોય, તો તે ચતુષ્કોણ સમાંતરબાજુ ચતુષ્કોણ બને છે.<br>
-                            <b style='color:#0284c7;'>&there4; ABED સમાંતરબાજુ ચતુષ્કોણ છે.</b> (આ પરથી <b>AD = BE અને AD || BE</b> થશે).<br><br>
-                            
-                            <b>(ii) ચતુષ્કોણ BEFC સમાંતરબાજુ ચતુષ્કોણ છે:</b><br>
-                            તે જ રીતે, પક્ષમાં આપેલું છે કે, <b>BC = EF અને BC || EF</b>.<br>
-                            ઉપરના નિયમ મુજબ જ:<br>
-                            <b style='color:#0284c7;'>&there4; BEFC સમાંતરબાજુ ચતુષ્કોણ છે.</b> (આ પરથી <b>CF = BE અને CF || BE</b> થશે).<br><br>
-                            
-                            <b>(iii) AD || CF અને AD = CF:</b><br>
-                            પરિણામ (i) પરથી: AD = BE અને AD || BE.<br>
-                            પરિણામ (ii) પરથી: CF = BE અને CF || BE.<br>
-                            જ્યારે બે વસ્તુઓ કોઈ એક ત્રીજી વસ્તુ (અહીં BE) ને સમાન અને સમાંતર હોય, ત્યારે તેઓ એકબીજાને પણ સમાન અને સમાંતર થાય છે.<br>
-                            <b style='color:#0284c7;'>&there4; AD = CF અને AD || CF.</b><br><br>
-                            
-                            <b>(iv) ચતુષ્કોણ ACFD સમાંતરબાજુ ચતુષ્કોણ છે:</b><br>
-                            ઉપર પરિણામ (iii) માં આપણે સાબિત કર્યું કે AD અને CF સમાન અને સમાંતર છે.<br>
-                            તેથી ચતુષ્કોણ ACFD ની સામસામેની બાજુઓની એક જોડ સમાન અને સમાંતર થઈ ગઈ.<br>
-                            <b style='color:#0284c7;'>&there4; ACFD સમાંતરબાજુ ચતુષ્કોણ છે.</b><br><br>
-                            
-                            <b>(v) AC = DF:</b><br>
-                            ચતુષ્કોણ ACFD સમાંતરબાજુ ચતુષ્કોણ હોવાથી, તેની સામસામેની બાજુઓ સમાન હોય.<br>
-                            <b style='color:#0284c7;'>&there4; AC = DF.</b><br><br>
-                            
-                            <b>(vi) &Delta;ABC &cong; &Delta;DEF:</b><br>
-                            &Delta;ABC અને &Delta;DEF માં:<br>
-                            1) <b>AB = DE</b> (પક્ષમાં આપેલ છે)<br>
-                            2) <b>BC = EF</b> (પક્ષમાં આપેલ છે)<br>
-                            3) <b>AC = DF</b> (ઉપર પરિણામ v માં સાબિત કર્યું)<br>
-                            <b style='color:#be123c; font-size:16px;'>&there4; બાબાબા (SSS) એકરૂપતાના નિયમ મુજબ &Delta;ABC &cong; &Delta;DEF.</b> (સાબિત થાય છે)
+                        <p style='margin:0 0 8px 0; font-size:15px; color:#0c4a6e;'><b>પક્ષ (આપેલ છે):</b> સમલંબ ચતુષ્કોણ ABCD માં <b>AB || CD</b> અને <b>AD = BC</b> છે.</p>
+                        <p style='margin:0 0 12px 0; font-size:15px; color:#0c4a6e;'><b>રચના:</b> AB ને લંબાવો અને C માંથી DA ને સમાંતર રેખા દોરો, જે લંબાવેલા AB ને બિંદુ <b>E</b> માં છેદે. (તથા વિકર્ણો AC અને BD જોડો.)</p>
+                        
+                        <div style='font-size:14px; color:#0369a1; line-height:1.85; margin-left:8px;'>
+                            <b>પૂર્વતૈયારી (આકૃતિ પરથી મુખ્ય પરિણામ):</b><br>
+                            અહીં, AB || CD હોવાથી લંબાવેલી રેખા <b>AE || DC</b> થાય.<br>
+                            વળી, રચના મુજબ <b>AD || CE</b> છે.<br>
+                            સામસામેની બંને જોડ સમાંતર હોવાથી, <b style='color:#0284c7;'>ચતુષ્કોણ AECD સમાંતરબાજુ ચતુષ્કોણ છે.</b><br>
+                            સમાંતરબાજુ ચતુષ્કોણની સામસામેની બાજુઓ સમાન હોય છે:<br>
+                            &there4; <b>AD = CE</b> ......(પરિણામ 1)<br>
+                            પરંતુ પક્ષમાં આપેલ છે કે, <b>AD = BC</b> ......(પરિણામ 2)<br>
+                            પરિણામ (1) અને (2) પરથી: <b>BC = CE</b> થાય.<br>
+                            હવે, &Delta;BCE માં BC = CE હોવાથી, સમાન બાજુઓની સામેના ખૂણા પણ સમાન થાય:<br>
+                            &there4; <b style='color:#ea580c;'>&ang;CBE = &ang;E</b> ......(પરિણામ 3)<br><br>
+
+                            <b>(i) &ang;A = &ang;B સાબિત કરવું:</b><br>
+                            અહીં AD || CE અને તેમની છેદિકા AE છે. છેદિકાની એક જ તરફના અંતઃકોણો પૂરક (સરવાળો 180&deg;) હોય છે:<br>
+                            &there4; <b>&ang;A + &ang;E = 180&deg;</b> ......(પરિણામ 4)<br>
+                            હવે, રેખા AE પર બિંદુ B આવેલું હોવાથી &ang;B (એટલે કે &ang;ABC) અને &ang;CBE રૈખિક જોડના ખૂણા બને છે:<br>
+                            &there4; <b>&ang;B + &ang;CBE = 180&deg;</b> ......(પરિણામ 5)<br>
+                            પરિણામ (4) અને (5) ની જમણી બાજુ 180&deg; હોવાથી બંનેને સરખાવતા:<br>
+                            &ang;A + &ang;E = &ang;B + &ang;CBE<br>
+                            પરંતુ પરિણામ (3) મુજબ &ang;CBE = &ang;E હોવાથી બંને બાજુથી તે દૂર થશે:<br>
+                            <b style='color:#be123c; font-size:15px;'>&there4; &ang;A = &ang;B</b> (સાબિત થાય છે)<br><br>
+
+                            <b>(ii) &ang;C = &ang;D સાબિત કરવું:</b><br>
+                            AB || CD હોવાથી, છેદિકાની એક જ તરફના અંતઃકોણોનો સરવાળો 180&deg; થાય:<br>
+                            &bull; છેદિકા AD માટે: &ang;A + &ang;D = 180&deg; &rArr; <b>&ang;D = 180&deg; &minus; &ang;A</b><br>
+                            &bull; છેદિકા BC માટે: &ang;B + &ang;C = 180&deg; &rArr; <b>&ang;C = 180&deg; &minus; &ang;B</b><br>
+                            પરંતુ પરિણામ (i) માં આપણે સાબિત કર્યું કે &ang;A = &ang;B.<br>
+                            &there4; 180&deg; &minus; &ang;A = 180&deg; &minus; &ang;B<br>
+                            <b style='color:#be123c; font-size:15px;'>&there4; &ang;C = &ang;D</b> (સાબિત થાય છે)<br><br>
+
+                            <b>(iii) &Delta;ABC &cong; &Delta;BAD સાબિત કરવું:</b><br>
+                            &Delta;ABC અને &Delta;BAD માં:<br>
+                            1) <b>BC = AD</b> (પક્ષમાં આપેલ છે)<br>
+                            2) <b>&ang;ABC = &ang;BAD</b> (એટલે કે &ang;B = &ang;A, પરિણામ (i) પરથી)<br>
+                            3) <b>AB = BA</b> (સામાન્ય બાજુ)<br>
+                            <b style='color:#be123c; font-size:15px;'>&there4; બાખૂબા (SAS) એકરૂપતાની શરત મુજબ, &Delta;ABC &cong; &Delta;BAD.</b> (સાબિત થાય છે)<br><br>
+
+                            <b>(iv) વિકર્ણ AC = વિકર્ણ BD સાબિત કરવું:</b><br>
+                            પરિણામ (iii) મુજબ &Delta;ABC &cong; &Delta;BAD છે.<br>
+                            એકરૂપ ત્રિકોણોના અનુરૂપ અંગો સમાન હોય છે (CPCT મુજબ):<br>
+                            <b style='color:#1d4ed8; font-size:16px;'>&there4; વિકર્ણ AC = વિકર્ણ BD.</b> (સાબિત થાય છે)
                         </div>
                     </div>
                 </div>
                 
                 <div style='background-color:#fffbeb; padding:15px; border-radius:8px; border:2px dashed #ca8a04; margin-top:15px;'>
                     <b style='color:#b45309; font-size:16px;'>🎯 Nitesh Sir ની સ્માર્ટ ટ્રીક:</b> 
-                    <p style='margin:5px 0 0 0; font-size:15px; color:#854d0e;'>આ દાખલો <b>"ટ્રેનના ડબ્બા"</b> જેવો છે! એક ડબ્બો સાબિત કરો એટલે બીજો તેની સાથે આપોઆપ ખેંચાઈને સાબિત થઈ જાય. ખાલી એક જ નિયમ યાદ રાખવાનો: <b>"જો એક જોડ સમાન અને સમાંતર હોય, તો આખો ચતુષ્કોણ સમાંતરબાજુ બની જાય."</b> બસ આ જ નિયમ વારંવાર લગાવતા જાવ એટલે 6 એ 6 સાબિતી પૂરી!</p>
+                    <p style='margin:5px 0 0 0; font-size:15px; color:#854d0e;'>આ આખા દાખલાની ચાવી ફક્ત <b>એક જ રચના (CE)</b> માં છુપાયેલી છે! જેવી CE દોરો એટલે <b>AECD સમાંતરબાજુ ચતુષ્કોણ</b> બને અને બાજુમાં <b>&Delta;BCE સમદ્વિબાજુ ત્રિકોણ</b> બની જાય. બસ, 180&deg; વાળા બે સમીકરણ સરખાવો એટલે <b>&ang;A = &ang;B</b> મળી જાય — અને એ મળી ગયું એટલે બાકીના ત્રણેય ભાગ (&ang;C = &ang;D, &Delta;ABC &cong; &Delta;BAD અને AC = BD) 10 સેકન્ડમાં આપોઆપ સાબિત થઈ જાય!</p>
                 </div>`
             },
+            
                         
             { 
                 "questionNumber": "સ્વાધ્યાય 8.2 - પ્રશ્ન 1",
