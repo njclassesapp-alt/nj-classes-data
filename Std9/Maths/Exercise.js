@@ -5729,30 +5729,54 @@ var njMathsExercise = {
                 "answer": `
                 <div style='background-color:#ffffff; padding:15px; border:1px solid #cbd5e1; border-radius:8px;'>
                     <div style='text-align:center; overflow-x:auto; background-color:#f8fafc; padding:15px; border-radius:8px; border:1px dashed #cbd5e1; margin-bottom:15px;'>
-                        <svg viewBox="0 0 350 250" style="width:100%; max-width:350px;" xmlns="http://www.w3.org/2000/svg">
-                            <polygon points="175,20 300,125 175,230 50,125" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+                        <svg viewBox="0 0 350 255" style="width:100%; max-width:350px;" xmlns="http://www.w3.org/2000/svg">
+                            <!-- સમબાજુ ચતુષ્કોણ ABCD (A: ડાબે, B: ઉપર, C: જમણે, D: નીચે) -->
+                            <polygon points="50,125 175,20 300,125 175,230" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
                             
-                            <line x1="175" y1="20" x2="175" y2="230" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,4"/>
-                            <line x1="50" y1="125" x2="300" y2="125" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,4"/>
-                            
+                            <!-- લંબચોરસ PQRS -->
                             <polygon points="112.5,72.5 237.5,72.5 237.5,177.5 112.5,177.5" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
                             
+                            <!-- નાનો સમાંતરબાજુ ચતુષ્કોણ OMQN હાઇલાઇટ -->
+                            <polygon points="175,125 175,72.5 237.5,72.5 237.5,125" fill="#ffedd5" fill-opacity="0.7" stroke="none"/>
+                            
+                            <!-- વિકર્ણો AC અને BD -->
+                            <line x1="50" y1="125" x2="300" y2="125" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,4"/>
+                            <line x1="175" y1="20" x2="175" y2="230" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,4"/>
+                            
+                            <!-- લંબચોરસ PQRS ની બોર્ડર ફરીથી ઉપર દેખાય તે માટે -->
+                            <polygon points="112.5,72.5 237.5,72.5 237.5,177.5 112.5,177.5" fill="none" stroke="#0284c7" stroke-width="2"/>
+                            
+                            <!-- 90° કાટખૂણાની નિશાનીઓ (∠BOC અને ∠PQR પર) -->
+                            <polyline points="175,113 187,113 187,125" fill="none" stroke="#ea580c" stroke-width="1.5"/>
+                            <polyline points="225.5,72.5 225.5,84.5 237.5,84.5" fill="none" stroke="#ea580c" stroke-width="1.5"/>
+                            
+                            <!-- મધ્યબિંદુઓ P, Q, R, S -->
                             <circle cx="112.5" cy="72.5" r="4" fill="#be123c"/>
                             <circle cx="237.5" cy="72.5" r="4" fill="#be123c"/>
                             <circle cx="237.5" cy="177.5" r="4" fill="#be123c"/>
                             <circle cx="112.5" cy="177.5" r="4" fill="#be123c"/>
                             
-                            <polyline points="122.5,72.5 122.5,82.5 112.5,82.5" fill="none" stroke="#ea580c" stroke-width="1.5"/>
+                            <!-- છેદબિંદુઓ O, M, N -->
+                            <circle cx="175" cy="125" r="3" fill="#ea580c"/>
+                            <circle cx="175" cy="72.5" r="3" fill="#ea580c"/>
+                            <circle cx="237.5" cy="125" r="3" fill="#ea580c"/>
                             
-                            <text x="170" y="15" fill="#16a34a" font-weight="bold">A</text>
-                            <text x="310" y="130" fill="#16a34a" font-weight="bold">B</text>
-                            <text x="170" y="245" fill="#16a34a" font-weight="bold">C</text>
-                            <text x="35" y="130" fill="#16a34a" font-weight="bold">D</text>
+                            <!-- સમબાજુ ચતુષ્કોણનાં નામ A, B, C, D -->
+                            <text x="30" y="130" fill="#16a34a" font-weight="bold" font-size="15">A</text>
+                            <text x="170" y="15" fill="#16a34a" font-weight="bold" font-size="15">B</text>
+                            <text x="308" y="130" fill="#16a34a" font-weight="bold" font-size="15">C</text>
+                            <text x="170" y="248" fill="#16a34a" font-weight="bold" font-size="15">D</text>
                             
-                            <text x="95" y="65" fill="#be123c" font-weight="bold">P</text>
-                            <text x="245" y="65" fill="#be123c" font-weight="bold">Q</text>
-                            <text x="245" y="190" fill="#be123c" font-weight="bold">R</text>
-                            <text x="95" y="190" fill="#be123c" font-weight="bold">S</text>
+                            <!-- મધ્યબિંદુઓનાં નામ P, Q, R, S -->
+                            <text x="93" y="68" fill="#be123c" font-weight="bold" font-size="15">P</text>
+                            <text x="245" y="68" fill="#be123c" font-weight="bold" font-size="15">Q</text>
+                            <text x="245" y="190" fill="#be123c" font-weight="bold" font-size="15">R</text>
+                            <text x="93" y="190" fill="#be123c" font-weight="bold" font-size="15">S</text>
+                            
+                            <!-- છેદબિંદુઓનાં નામ O, M, N -->
+                            <text x="157" y="142" fill="#ea580c" font-weight="bold" font-size="14">O</text>
+                            <text x="155" y="66" fill="#ea580c" font-weight="bold" font-size="14">M</text>
+                            <text x="244" y="120" fill="#ea580c" font-weight="bold" font-size="14">N</text>
                         </svg>
                     </div>
 
@@ -5760,22 +5784,28 @@ var njMathsExercise = {
                         <p style='margin:0 0 10px 0; font-size:15px; color:#881337;'><b>સાબિતી:</b></p>
                         <div style='font-size:14px; color:#4c0519; line-height:1.8; margin-left:10px;'>
                             <b>પગલું 1: PQRS સમાંતરબાજુ ચતુષ્કોણ છે તેમ સાબિત કરવું.</b><br>
+                            સમબાજુ ચતુષ્કોણ ABCD માં P, Q, R અને S અનુક્રમે બાજુઓ AB, BC, CD અને DA નાં મધ્યબિંદુઓ છે. વિકર્ણો AC અને BD દોરો.<br>
                             આગળના પ્રશ્ન (પ્રશ્ન 1) ની જેમ જ, મધ્યબિંદુ પ્રમેયનો ઉપયોગ કરીને:<br>
-                            &Delta;ABC માં: PQ || AC અને PQ = 1/2 AC<br>
-                            &Delta;DAC માં: SR || AC અને SR = 1/2 AC<br>
+                            &Delta;ABC માં: P અને Q અનુક્રમે AB અને BC નાં મધ્યબિંદુઓ હોવાથી,<br>
+                            PQ || AC અને PQ = 1/2 AC<br>
+                            &Delta;DAC માં: S અને R અનુક્રમે DA અને CD નાં મધ્યબિંદુઓ હોવાથી,<br>
+                            SR || AC અને SR = 1/2 AC<br>
                             &there4; PQ || SR અને PQ = SR.<br>
                             <b style='color:#be123c;'>&there4; PQRS સમાંતરબાજુ ચતુષ્કોણ છે.</b> ......(પરિણામ 1)<br><br>
                             
                             <b>પગલું 2: PQRS ને લંબચોરસ સાબિત કરવો.</b><br>
                             સમાંતરબાજુ ચતુષ્કોણને લંબચોરસ સાબિત કરવા માટે તેનો <b>કોઈ એક ખૂણો 90&deg;</b> નો સાબિત કરવો પડે.<br>
                             આપણે જાણીએ છીએ કે <b>સમબાજુ ચતુષ્કોણ (ABCD) ના વિકર્ણો (AC અને BD) એકબીજાને કાટખૂણે (90&deg; એ) છેદે છે.</b><br>
-                            ધારો કે AC અને BD બિંદુ O માં છેદે છે, તો &ang;AOB = 90&deg; થાય.<br><br>
+                            આકૃતિમાં દર્શાવ્યા મુજબ, વિકર્ણો AC અને BD બિંદુ O માં છેદે છે, તેથી <b>&ang;BOC = 90&deg;</b> થાય.<br><br>
                             
-                            હવે, PQ || AC હોવાથી, અને QR || BD (બીજા વિકર્ણ માટે મધ્યબિંદુ પ્રમેય) હોવાથી,<br>
-                            વચ્ચે બનતો નાનો ચતુષ્કોણ (ધારો કે OMRN) પણ સમાંતરબાજુ ચતુષ્કોણ બને છે.<br>
+                            હવે, &Delta;BCD માં Q અને R અનુક્રમે BC અને CD નાં મધ્યબિંદુઓ હોવાથી, મધ્યબિંદુ પ્રમેય મુજબ <b>QR || BD</b> થાય.<br>
+                            ધારો કે PQ વિકર્ણ BD ને બિંદુ M માં અને QR વિકર્ણ AC ને બિંદુ N માં છેદે છે.<br>
+                            અહીં, PQ || AC હોવાથી <b>MQ || ON</b> અને QR || BD હોવાથી <b>QN || OM</b> થાય.<br>
+                            &there4; વચ્ચે બનતો નાનો ચતુષ્કોણ <b>OMQN</b> સમાંતરબાજુ ચતુષ્કોણ બને છે.<br>
                             સમાંતરબાજુ ચતુષ્કોણના સામસામેના ખૂણા સમાન હોય છે.<br>
-                            &there4; <b>&ang;PQR = &ang;AOB</b><br>
-                            પરંતુ &ang;AOB = 90&deg; છે.<br>
+                            &there4; <b>&ang;MQN = &ang;MON</b><br>
+                            એટલે કે, <b>&ang;PQR = &ang;BOC</b><br>
+                            પરંતુ &ang;BOC = 90&deg; છે.<br>
                             &there4; <b style='color:#be123c; font-size:16px;'>&ang;PQR = 90&deg;</b><br><br>
                             
                             જે સમાંતરબાજુ ચતુષ્કોણનો એક ખૂણો કાટખૂણો હોય, તે લંબચોરસ છે.<br>
@@ -5784,6 +5814,7 @@ var njMathsExercise = {
                     </div>
                 </div>`
             },
+            
             { 
                 "questionNumber": "સ્વાધ્યાય 8.2 - પ્રશ્ન 3",
                 "marks": 5,
