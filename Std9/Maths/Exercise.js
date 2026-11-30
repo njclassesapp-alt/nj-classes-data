@@ -5778,61 +5778,51 @@ var njMathsExercise = {
                     <p style='margin:5px 0 0 0; font-size:15px; color:#854d0e;'>આ દાખલાને <b>"સેન્ડવીચ ટ્રીક (Sandwich Trick)"</b> કહેવાય! વચ્ચેનો વિકર્ણ (AC) એ બ્રેડ છે. ઉપરના મધ્યબિંદુઓ (SR) અને નીચેના મધ્યબિંદુઓ (PQ) એ બ્રેડના અડધા જ હોય. બંને બ્રેડથી અડધા છે, એટલે એકબીજાને સમાન થઈ ગયા! અને સમાન થઈ ગયા એટલે આખો ચતુષ્કોણ સમાંતરબાજુ બની ગયો!</p>
                 </div>`
             },
-            { 
+            
+                            { 
                 "questionNumber": "સ્વાધ્યાય 8.2 - પ્રશ્ન 2",
                 "marks": 5,
                 "question": "સમબાજુ ચતુષ્કોણ ABCD ની બાજુઓ AB, BC, CD અને DA નાં મધ્યબિંદુઓ અનુક્રમે P, Q, R અને S છે. સાબિત કરો કે ચતુષ્કોણ PQRS લંબચોરસ છે.", 
                 "answer": `
                 <div style='background-color:#ffffff; padding:15px; border:1px solid #cbd5e1; border-radius:8px;'>
                     <div style='text-align:center; overflow-x:auto; background-color:#f8fafc; padding:15px; border-radius:8px; border:1px dashed #cbd5e1; margin-bottom:15px;'>
-                        <svg viewBox="0 0 350 255" style="width:100%; max-width:350px;" xmlns="http://www.w3.org/2000/svg">
-                            <!-- સમબાજુ ચતુષ્કોણ ABCD (A: ડાબે, B: ઉપર, C: જમણે, D: નીચે) -->
+                        <svg viewBox="0 0 350 250" style="width:100%; max-width:350px;" xmlns="http://www.w3.org/2000/svg">
                             <polygon points="50,125 175,20 300,125 175,230" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
                             
-                            <!-- લંબચોરસ PQRS -->
                             <polygon points="112.5,72.5 237.5,72.5 237.5,177.5 112.5,177.5" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
                             
-                            <!-- નાનો સમાંતરબાજુ ચતુષ્કોણ OMQN હાઇલાઇટ -->
-                            <polygon points="175,125 175,72.5 237.5,72.5 237.5,125" fill="#ffedd5" fill-opacity="0.7" stroke="none"/>
+                            <polygon points="175,125 175,72.5 237.5,72.5 237.5,125" fill="#ffedd5"/>
                             
-                            <!-- વિકર્ણો AC અને BD -->
-                            <line x1="50" y1="125" x2="300" y2="125" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,4"/>
-                            <line x1="175" y1="20" x2="175" y2="230" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,4"/>
+                            <line x1="50" y1="125" x2="300" y2="125" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,4"/>
+                            <line x1="175" y1="20" x2="175" y2="230" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,4"/>
                             
-                            <!-- લંબચોરસ PQRS ની બોર્ડર ફરીથી ઉપર દેખાય તે માટે -->
                             <polygon points="112.5,72.5 237.5,72.5 237.5,177.5 112.5,177.5" fill="none" stroke="#0284c7" stroke-width="2"/>
                             
-                            <!-- 90° કાટખૂણાની નિશાનીઓ (∠BOC અને ∠PQR પર) -->
-                            <polyline points="175,113 187,113 187,125" fill="none" stroke="#ea580c" stroke-width="1.5"/>
-                            <polyline points="225.5,72.5 225.5,84.5 237.5,84.5" fill="none" stroke="#ea580c" stroke-width="1.5"/>
+                            <polyline points="175,115 185,115 185,125" fill="none" stroke="#ea580c" stroke-width="1.5"/>
+                            <polyline points="227.5,72.5 227.5,82.5 237.5,82.5" fill="none" stroke="#ea580c" stroke-width="1.5"/>
                             
-                            <!-- મધ્યબિંદુઓ P, Q, R, S -->
                             <circle cx="112.5" cy="72.5" r="4" fill="#be123c"/>
                             <circle cx="237.5" cy="72.5" r="4" fill="#be123c"/>
                             <circle cx="237.5" cy="177.5" r="4" fill="#be123c"/>
                             <circle cx="112.5" cy="177.5" r="4" fill="#be123c"/>
                             
-                            <!-- છેદબિંદુઓ O, M, N -->
                             <circle cx="175" cy="125" r="3" fill="#ea580c"/>
                             <circle cx="175" cy="72.5" r="3" fill="#ea580c"/>
                             <circle cx="237.5" cy="125" r="3" fill="#ea580c"/>
                             
-                            <!-- સમબાજુ ચતુષ્કોણનાં નામ A, B, C, D -->
-                            <text x="30" y="130" fill="#16a34a" font-weight="bold" font-size="15">A</text>
-                            <text x="170" y="15" fill="#16a34a" font-weight="bold" font-size="15">B</text>
-                            <text x="308" y="130" fill="#16a34a" font-weight="bold" font-size="15">C</text>
-                            <text x="170" y="248" fill="#16a34a" font-weight="bold" font-size="15">D</text>
+                            <text x="32" y="130" fill="#16a34a" font-weight="bold">A</text>
+                            <text x="170" y="15" fill="#16a34a" font-weight="bold">B</text>
+                            <text x="308" y="130" fill="#16a34a" font-weight="bold">C</text>
+                            <text x="170" y="245" fill="#16a34a" font-weight="bold">D</text>
                             
-                            <!-- મધ્યબિંદુઓનાં નામ P, Q, R, S -->
-                            <text x="93" y="68" fill="#be123c" font-weight="bold" font-size="15">P</text>
-                            <text x="245" y="68" fill="#be123c" font-weight="bold" font-size="15">Q</text>
-                            <text x="245" y="190" fill="#be123c" font-weight="bold" font-size="15">R</text>
-                            <text x="93" y="190" fill="#be123c" font-weight="bold" font-size="15">S</text>
+                            <text x="95" y="65" fill="#be123c" font-weight="bold">P</text>
+                            <text x="245" y="65" fill="#be123c" font-weight="bold">Q</text>
+                            <text x="245" y="190" fill="#be123c" font-weight="bold">R</text>
+                            <text x="95" y="190" fill="#be123c" font-weight="bold">S</text>
                             
-                            <!-- છેદબિંદુઓનાં નામ O, M, N -->
-                            <text x="157" y="142" fill="#ea580c" font-weight="bold" font-size="14">O</text>
-                            <text x="155" y="66" fill="#ea580c" font-weight="bold" font-size="14">M</text>
-                            <text x="244" y="120" fill="#ea580c" font-weight="bold" font-size="14">N</text>
+                            <text x="157" y="142" fill="#ea580c" font-weight="bold">O</text>
+                            <text x="155" y="66" fill="#ea580c" font-weight="bold">M</text>
+                            <text x="244" y="120" fill="#ea580c" font-weight="bold">N</text>
                         </svg>
                     </div>
 
@@ -5870,6 +5860,7 @@ var njMathsExercise = {
                     </div>
                 </div>`
             },
+            
             
             { 
                 "questionNumber": "સ્વાધ્યાય 8.2 - પ્રશ્ન 3",
