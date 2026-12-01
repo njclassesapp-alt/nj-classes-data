@@ -5978,7 +5978,161 @@ var njMathsExercise = {
                         </div>
                     </div>
                 </div>`
-            }   
+            },
+        
+
+            { 
+                "questionNumber": "સ્વાધ્યાય 8.2 - પ્રશ્ન 5",
+                "marks": 5,
+                "question": "સમાંતરબાજુ ચતુષ્કોણ ABCD માં બાજુઓ AB અને CD નાં મધ્યબિંદુઓ અનુક્રમે E અને F છે. (જુઓ આકૃતિ 8.22.) સાબિત કરો કે રેખાખંડ AF અને EC વિકર્ણ BD નું ત્રણ સમાન ભાગમાં વિભાજન કરે છે.", 
+                "answer": `
+                <div style='background-color:#ffffff; padding:15px; border:1px solid #cbd5e1; border-radius:8px;'>
+                    <div style='text-align:center; overflow-x:auto; background-color:#f8fafc; padding:15px; border-radius:8px; border:1px dashed #cbd5e1; margin-bottom:15px;'>
+                        <svg viewBox="0 0 350 250" style="width:100%; max-width:350px;" xmlns="http://www.w3.org/2000/svg">
+                            <polygon points="55,200 245,200 295,45 105,45" fill="#f0f9ff" stroke="#0284c7" stroke-width="2"/>
+                            
+                            <polygon points="55,200 150,200 295,45 200,45" fill="#fff7ed"/>
+                            
+                            <polygon points="55,200 245,200 295,45 105,45" fill="none" stroke="#0284c7" stroke-width="2"/>
+                            
+                            <line x1="105" y1="45" x2="245" y2="200" stroke="#16a34a" stroke-width="2"/>
+                            <line x1="55" y1="200" x2="200" y2="45" stroke="#be123c" stroke-width="2"/>
+                            <line x1="150" y1="200" x2="295" y2="45" stroke="#be123c" stroke-width="2"/>
+                            
+                            <circle cx="150" cy="200" r="4" fill="#be123c"/>
+                            <circle cx="200" cy="45" r="4" fill="#be123c"/>
+                            <circle cx="151.7" cy="96.7" r="4" fill="#ea580c"/>
+                            <circle cx="198.3" cy="148.3" r="4" fill="#ea580c"/>
+                            
+                            <text x="37" y="206" fill="#0f172a" font-weight="bold">A</text>
+                            <text x="253" y="206" fill="#0f172a" font-weight="bold">B</text>
+                            <text x="302" y="47" fill="#0f172a" font-weight="bold">C</text>
+                            <text x="87" y="47" fill="#0f172a" font-weight="bold">D</text>
+                            
+                            <text x="145" y="220" fill="#be123c" font-weight="bold">E</text>
+                            <text x="195" y="34" fill="#be123c" font-weight="bold">F</text>
+                            <text x="166" y="102" fill="#ea580c" font-weight="bold">P</text>
+                            <text x="213" y="154" fill="#ea580c" font-weight="bold">Q</text>
+                            
+                            <text x="175" y="242" text-anchor="middle" fill="#475569" font-weight="bold">આકૃતિ 8.22</text>
+                        </svg>
+                    </div>
+
+                    <div style='background-color:#fff1f2; padding:12px; border-left:4px solid #be123c; border-radius:5px;'>
+                        <p style='margin:0 0 10px 0; font-size:15px; color:#881337;'><b>સાબિતી:</b></p>
+                        <div style='font-size:14px; color:#4c0519; line-height:1.85; margin-left:10px;'>
+                            <b>પક્ષ અને સાધ્ય:</b><br>
+                            સમાંતરબાજુ ચતુષ્કોણ ABCD માં E એ AB નું અને F એ CD નું મધ્યબિંદુ છે. રેખાખંડ AF અને EC વિકર્ણ BD ને અનુક્રમે બિંદુ <b>P</b> અને <b>Q</b> માં છેદે છે.<br>
+                            આપણે સાબિત કરવાનું છે કે: <b>DP = PQ = QB</b>.<br><br>
+                            
+                            <b>પગલું 1: ચતુષ્કોણ AECF સમાંતરબાજુ ચતુષ્કોણ છે તેમ સાબિત કરવું.</b><br>
+                            ચતુષ્કોણ ABCD સમાંતરબાજુ ચતુષ્કોણ હોવાથી તેની સામસામેની બાજુઓ સમાન અને સમાંતર હોય:<br>
+                            <b>AB = CD</b> અને <b>AB || CD</b><br>
+                            બંને બાજુ 1/2 વડે ગુણતાં: <b>1/2 AB = 1/2 CD</b><br>
+                            પરંતુ E એ AB નું અને F એ CD નું મધ્યબિંદુ હોવાથી, <b>AE = 1/2 AB</b> અને <b>CF = 1/2 CD</b> થાય.<br>
+                            &there4; <b>AE = CF</b> અને <b>AE || CF</b> (કારણ કે AB || CD)<br>
+                            સામસામેની બાજુઓની એક જોડ સમાન અને સમાંતર હોવાથી, <b>ચતુષ્કોણ AECF સમાંતરબાજુ ચતુષ્કોણ છે.</b><br>
+                            <b style='color:#be123c;'>&there4; AF || EC</b> (સમાંતરબાજુ ચતુષ્કોણની સામસામેની બાજુઓ) ......(પરિણામ 1)<br><br>
+                            
+                            <b>પગલું 2: &Delta;DQC માં DP = PQ સાબિત કરવું.</b><br>
+                            &Delta;DQC માં:<br>
+                            1) <b>F એ બાજુ DC નું મધ્યબિંદુ છે.</b> (પક્ષમાં આપેલ છે)<br>
+                            2) <b>FP || CQ</b> (કારણ કે પરિણામ 1 મુજબ AF || EC છે)<br>
+                            મધ્યબિંદુ પ્રમેયના પ્રતીપ (પ્રમેય 8.9) મુજબ, P એ બાજુ DQ નું મધ્યબિંદુ બને.<br>
+                            <b style='color:#be123c;'>&there4; DP = PQ</b> ......(પરિણામ 2)<br><br>
+                            
+                            <b>પગલું 3: &Delta;ABP માં PQ = QB સાબિત કરવું.</b><br>
+                            &Delta;ABP માં:<br>
+                            1) <b>E એ બાજુ AB નું મધ્યબિંદુ છે.</b> (પક્ષમાં આપેલ છે)<br>
+                            2) <b>EQ || AP</b> (કારણ કે પરિણામ 1 મુજબ AF || EC છે)<br>
+                            મધ્યબિંદુ પ્રમેયના પ્રતીપ (પ્રમેય 8.9) મુજબ, Q એ બાજુ PB નું મધ્યબિંદુ બને.<br>
+                            <b style='color:#be123c;'>&there4; PQ = QB</b> ......(પરિણામ 3)<br><br>
+                            
+                            <b>પગલું 4: ત્રણ સમાન ભાગ સાબિત કરવા.</b><br>
+                            પરિણામ (2) અને પરિણામ (3) ને સરખાવતાં:<br>
+                            <b style='color:#1d4ed8; font-size:16px;'>&there4; DP = PQ = QB</b><br>
+                            આમ, રેખાખંડ AF અને EC વિકર્ણ BD નું ત્રણ સમાન ભાગમાં વિભાજન કરે છે. (સાબિત થાય છે)
+                        </div>
+                    </div>
+                </div>
+                
+                <div style='background-color:#fffbeb; padding:15px; border-radius:8px; border:2px dashed #ca8a04; margin-top:15px;'>
+                    <b style='color:#b45309; font-size:16px;'>🎯 Nitesh Sir ની સ્માર્ટ ટ્રીક:</b> 
+                    <p style='margin:5px 0 0 0; font-size:15px; color:#854d0e;'>આ દાખલાને બસ <b>3 સ્ટેપમાં</b> યાદ રાખો: (1) વચ્ચેનો ચતુષ્કોણ <b>AECF સમાંતરબાજુ</b> બનાવીને <b>AF || EC</b> લાવો. (2) ઉપરના ત્રિકોણ <b>&Delta;DQC</b> માંથી <b>DP = PQ</b> મેળવો. (3) નીચેના ત્રિકોણ <b>&Delta;ABP</b> માંથી <b>PQ = QB</b> મેળવો. ત્રણેય ભેગા કરો એટલે <b>DP = PQ = QB</b> તૈયાર!</p>
+                </div>`
+            },
+            { 
+                "questionNumber": "સ્વાધ્યાય 8.2 - પ્રશ્ન 6",
+                "marks": 5,
+                "question": "&Delta;ABC માં &ang;C કાટકોણ છે. કર્ણ AB ના મધ્યબિંદુ M માંથી પસાર થતી અને BC ને સમાંતર રેખા AC ને D માં છેદે છે. સાબિત કરો કે:<br>(i) D એ AC નું મધ્યબિંદુ છે.<br>(ii) MD &perp; AC<br>(iii) CM = MA = 1/2 AB", 
+                "answer": `
+                <div style='background-color:#ffffff; padding:15px; border:1px solid #cbd5e1; border-radius:8px;'>
+                    <div style='text-align:center; overflow-x:auto; background-color:#f8fafc; padding:15px; border-radius:8px; border:1px dashed #cbd5e1; margin-bottom:15px;'>
+                        <svg viewBox="0 0 350 230" style="width:100%; max-width:350px;" xmlns="http://www.w3.org/2000/svg">
+                            <polygon points="75,45 75,195 275,195" fill="#f0f9ff" stroke="#0284c7" stroke-width="2"/>
+                            
+                            <line x1="75" y1="120" x2="175" y2="120" stroke="#be123c" stroke-width="2"/>
+                            <line x1="75" y1="195" x2="175" y2="120" stroke="#16a34a" stroke-width="2" stroke-dasharray="4,4"/>
+                            
+                            <polyline points="75,180 90,180 90,195" fill="none" stroke="#ea580c" stroke-width="1.5"/>
+                            <polyline points="75,107 88,107 88,120" fill="none" stroke="#ea580c" stroke-width="1.5"/>
+                            
+                            <circle cx="75" cy="120" r="4" fill="#be123c"/>
+                            <circle cx="175" cy="120" r="4" fill="#be123c"/>
+                            
+                            <text x="68" y="34" fill="#0f172a" font-weight="bold">A</text>
+                            <text x="283" y="203" fill="#0f172a" font-weight="bold">B</text>
+                            <text x="56" y="205" fill="#0f172a" font-weight="bold">C</text>
+                            
+                            <text x="54" y="125" fill="#be123c" font-weight="bold">D</text>
+                            <text x="185" y="114" fill="#be123c" font-weight="bold">M</text>
+                        </svg>
+                    </div>
+
+                    <div style='background-color:#f0f9ff; padding:12px; border-left:4px solid #0284c7; border-radius:5px;'>
+                        <p style='margin:0 0 10px 0; font-size:15px; color:#0c4a6e;'><b>સાબિતી:</b></p>
+                        <div style='font-size:14px; color:#0369a1; line-height:1.85; margin-left:10px;'>
+                            <b>પક્ષ (આપેલ છે):</b><br>
+                            &Delta;ABC માં <b>&ang;ACB = 90&deg;</b> છે. M એ કર્ણ AB નું મધ્યબિંદુ છે (એટલે કે <b>MA = MB = 1/2 AB</b>).<br>
+                            M માંથી પસાર થતી રેખા <b>MD || BC</b> છે, જે AC ને બિંદુ D માં છેદે છે.<br><br>
+                            
+                            <b>(i) D એ AC નું મધ્યબિંદુ છે તેમ સાબિત કરવું:</b><br>
+                            &Delta;ABC માં:<br>
+                            1) <b>M એ બાજુ AB નું મધ્યબિંદુ છે.</b> (પક્ષ)<br>
+                            2) <b>MD || BC</b> (પક્ષ)<br>
+                            મધ્યબિંદુ પ્રમેયના પ્રતીપ (પ્રમેય 8.9) મુજબ, એક બાજુના મધ્યબિંદુમાંથી પસાર થતી અને બીજી બાજુને સમાંતર રેખા ત્રીજી બાજુને દુભાગે છે.<br>
+                            <b style='color:#0284c7; font-size:15px;'>&there4; D એ AC નું મધ્યબિંદુ છે.</b> (એટલે કે <b>AD = CD</b>) ......(પરિણામ 1)<br><br>
+                            
+                            <b>(ii) MD &perp; AC સાબિત કરવું:</b><br>
+                            અહીં <b>MD || BC</b> છે અને રેખાખંડ <b>AC</b> તેમની છેદિકા છે.<br>
+                            સમાંતર રેખાઓની છેદિકાથી બનતા અનુકોણો સમાન હોય છે:<br>
+                            <b>&ang;ADM = &ang;ACB</b><br>
+                            પરંતુ પક્ષમાં આપેલ છે કે <b>&ang;ACB = 90&deg;</b>.<br>
+                            &there4; <b>&ang;ADM = 90&deg;</b><br>
+                            તથા રૈખિક જોડના ખૂણા મુજબ <b>&ang;CDM = 180&deg; - 90&deg; = 90&deg;</b> પણ થાય.<br>
+                            <b style='color:#0284c7; font-size:15px;'>&there4; MD &perp; AC</b> (સાબિત થાય છે)<br><br>
+                            
+                            <b>(iii) CM = MA = 1/2 AB સાબિત કરવું:</b><br>
+                            આકૃતિમાં દર્શાવ્યા મુજબ રેખાખંડ <b>CM</b> જોડો.<br>
+                            હવે &Delta;ADM અને &Delta;CDM માં:<br>
+                            1) <b>AD = CD</b> (પરિણામ 1 પરથી, D એ AC નું મધ્યબિંદુ છે)<br>
+                            2) <b>&ang;ADM = &ang;CDM = 90&deg;</b> (ભાગ ii મુજબ MD &perp; AC)<br>
+                            3) <b>DM = DM</b> (બંને ત્રિકોણની સામાન્ય બાજુ)<br>
+                            &there4; <b>બાખૂબા (SAS)</b> એકરૂપતાની શરત મુજબ <b>&Delta;ADM &cong; &Delta;CDM</b>.<br>
+                            એકરૂપ ત્રિકોણોના અનુરૂપ અંગો સમાન હોય (CPCT મુજબ):<br>
+                            <b>MA = CM</b> ......(પરિણામ 2)<br>
+                            પરંતુ M એ કર્ણ AB નું મધ્યબિંદુ હોવાથી: <b>MA = 1/2 AB</b> ......(પરિણામ 3)<br>
+                            પરિણામ (2) અને (3) પરથી:<br>
+                            <b style='color:#be123c; font-size:16px;'>&there4; CM = MA = 1/2 AB</b> (સાબિત થાય છે)
+                        </div>
+                    </div>
+                </div>
+                
+                <div style='background-color:#fffbeb; padding:15px; border-radius:8px; border:2px dashed #ca8a04; margin-top:15px;'>
+                    <b style='color:#b45309; font-size:16px;'>🎯 Nitesh Sir ની સ્માર્ટ ટ્રીક:</b> 
+                    <p style='margin:5px 0 0 0; font-size:15px; color:#854d0e;'>આ દાખલામાં ત્રણેય ભાગ એકબીજાની સીડી છે: <b>(i)</b> મધ્યબિંદુ પ્રમેયના પ્રતીપથી <b>AD = CD</b> મળે, <b>(ii)</b> સમાંતર રેખાના અનુકોણથી <b>90&deg;</b> મળે, અને <b>(iii)</b> આ બંને પરિણામ અને સામાન્ય બાજુ DM ને <b>બાખૂબા (SAS)</b> માં મૂકો એટલે તરત જ <b>CM = MA = 1/2 AB</b> સાબિત થઈ જાય!</p>
+                </div>`
+            }
         ]
     },
         
