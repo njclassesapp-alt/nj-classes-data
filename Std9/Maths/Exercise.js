@@ -5937,26 +5937,28 @@ var njMathsExercise = {
                     </div>
 
                     <div style='text-align:center; overflow-x:auto; background-color:#f8fafc; padding:15px; border-radius:8px; border:1px dashed #cbd5e1; margin-bottom:15px;'>
-                        <svg viewBox="0 0 350 200" style="width:100%; max-width:350px;" xmlns="http://www.w3.org/2000/svg">
-                            <polygon points="50,160 300,160 220,40 100,40" fill="#fffbeb" stroke="#ca8a04" stroke-width="2"/>
+                        <svg viewBox="0 0 300 190" style="width:100%; max-width:290px;" xmlns="http://www.w3.org/2000/svg">
+                            <polygon points="45,160 255,160 205,40 85,40" fill="#fffbeb" stroke="#ca8a04" stroke-width="2"/>
                             
-                            <line x1="50" y1="160" x2="220" y2="40" stroke="#0f172a" stroke-width="2"/>
+                            <line x1="85" y1="40" x2="255" y2="160" stroke="#0f172a" stroke-width="2"/>
                             
-                            <line x1="75" y1="100" x2="260" y2="100" stroke="#be123c" stroke-width="2"/>
+                            <line x1="25" y1="100" x2="275" y2="100" stroke="#be123c" stroke-width="2"/>
+                            <polyline points="32,96 25,100 32,104" fill="none" stroke="#be123c" stroke-width="2"/>
+                            <polyline points="268,96 275,100 268,104" fill="none" stroke="#be123c" stroke-width="2"/>
                             
-                            <circle cx="135" cy="100" r="4" fill="#be123c"/>
-                            <text x="125" y="95" fill="#be123c" font-weight="bold">G</text>
+                            <circle cx="170" cy="100" r="4" fill="#be123c"/>
+                            <text x="176" y="92" fill="#be123c" font-weight="bold">G</text>
                             
-                            <circle cx="75" cy="100" r="4" fill="#1d4ed8"/>
-                            <circle cx="260" cy="100" r="4" fill="#1d4ed8"/>
+                            <circle cx="65" cy="100" r="4" fill="#1d4ed8"/>
+                            <circle cx="230" cy="100" r="4" fill="#1d4ed8"/>
                             
-                            <text x="35" y="170" fill="#ca8a04" font-weight="bold">A</text>
-                            <text x="310" y="170" fill="#ca8a04" font-weight="bold">B</text>
-                            <text x="230" y="35" fill="#ca8a04" font-weight="bold">C</text>
-                            <text x="90" y="35" fill="#ca8a04" font-weight="bold">D</text>
+                            <text x="28" y="166" fill="#ca8a04" font-weight="bold">A</text>
+                            <text x="263" y="166" fill="#ca8a04" font-weight="bold">B</text>
+                            <text x="211" y="36" fill="#ca8a04" font-weight="bold">C</text>
+                            <text x="70" y="36" fill="#ca8a04" font-weight="bold">D</text>
                             
-                            <text x="55" y="105" fill="#1d4ed8" font-weight="bold">E</text>
-                            <text x="270" y="105" fill="#1d4ed8" font-weight="bold">F</text>
+                            <text x="46" y="92" fill="#1d4ed8" font-weight="bold">E</text>
+                            <text x="240" y="92" fill="#1d4ed8" font-weight="bold">F</text>
                         </svg>
                         <p style='margin:5px 0 0 0; color:#64748b; font-size:13px;'>ધારો કે રેખા EF એ વિકર્ણ BD ને બિંદુ G માં છેદે છે.</p>
                     </div>
@@ -5965,20 +5967,23 @@ var njMathsExercise = {
                         <p style='margin:0 0 10px 0; font-size:15px; color:#881337;'><b>સાબિતી:</b></p>
                         <div style='font-size:14px; color:#4c0519; line-height:1.8; margin-left:10px;'>
                             <b>પગલું 1: &Delta;DAB માટે:</b><br>
-                            અહીં E એ AD નું મધ્યબિંદુ છે. અને પક્ષ મુજબ EG || AB છે (કારણ કે આખી લાઈન EF || AB છે).<br>
-                            મધ્યબિંદુ પ્રમેયના પ્રતીપ મુજબ: ત્રિકોણની એક બાજુના મધ્યબિંદુમાંથી દોરેલી સમાંતર રેખા ત્રીજી બાજુને દુભાગે.<br>
+                            અહીં E એ બાજુ AD નું મધ્યબિંદુ છે. અને પક્ષ મુજબ EF || AB છે.<br>
+                            બિંદુ G એ રેખા EF પર આવેલું હોવાથી <b>EG || AB</b> થાય.<br>
+                            મધ્યબિંદુ પ્રમેયના પ્રતીપ મુજબ, ત્રિકોણની એક બાજુ (AD) ના મધ્યબિંદુ (E) માંથી બીજી બાજુ (AB) ને સમાંતર દોરેલી રેખા ત્રીજી બાજુ (BD) ને દુભાગે છે.<br>
                             <b style='color:#be123c;'>&there4; G એ વિકર્ણ BD નું મધ્યબિંદુ છે.</b> ......(પરિણામ 1)<br><br>
                             
                             <b>પગલું 2: &Delta;BCD માટે:</b><br>
-                            સમલંબ ચતુષ્કોણમાં AB || DC આપેલ છે, અને આપણે દોરેલી રેખા EF || AB છે.<br>
-                            તેથી, ત્રણેય સમાંતર થાય: <b>EF || AB || DC</b>. આથી GF || DC થાય.<br>
-                            હવે &Delta;BCD માં, G એ BD નું મધ્યબિંદુ છે (પરિણામ 1 પરથી), અને GF || DC છે.<br>
-                            ફરીથી મધ્યબિંદુ પ્રમેયના પ્રતીપ મુજબ: G માંથી દોરેલી સમાંતર રેખા ત્રીજી બાજુ BC ને દુભાગે.<br>
+                            સમલંબ ચતુષ્કોણ ABCD માં <b>AB || DC</b> આપેલ છે, અને પક્ષ મુજબ <b>EF || AB</b> છે.<br>
+                            એક જ રેખા (AB) ને સમાંતર બે રેખાઓ પરસ્પર સમાંતર હોવાથી: <b>EF || AB || DC</b> થાય.<br>
+                            આથી, <b>GF || DC</b> થાય.<br>
+                            હવે &Delta;BCD માં, G એ BD નું મધ્યબિંદુ છે (પરિણામ 1 પરથી) અને GF || DC છે.<br>
+                            ફરીથી મધ્યબિંદુ પ્રમેયના પ્રતીપ મુજબ, G માંથી DC ને સમાંતર દોરેલી રેખા ત્રીજી બાજુ BC ને દુભાગે છે.<br>
                             <b style='color:#16a34a; font-size:16px;'>&there4; F એ બાજુ BC નું મધ્યબિંદુ છે.</b> (સાબિત થાય છે)
                         </div>
                     </div>
                 </div>`
             },
+            
         
 
             { 
